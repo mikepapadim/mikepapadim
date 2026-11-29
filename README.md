@@ -13,5 +13,6 @@ I run Java on GPUs — building GPU-accelerated runtimes, enabling the Nvidia Ec
 -  **[TornadoVM](https://github.com/beehive-lab/TornadoVM)** — core maintainer. A Java framework for transparently offloading JVM applications to GPUs, FPGAs, and multi-core CPUs without rewriting them in CUDA or OpenCL.
 -  **[Tornado Compiler (TC)](https://github.com/beehive-lab/TornadoVM/pull/1228)** — lead author. A modern Java bytecode to CUDA, Metal, OpenCL compiler to replace the legacy Graal-based compiler of TornadoVM. Leverages all modern Java features FFM, VarHandles, ClassFileAP etc. Also, with support of headless compilation and able to compile [Oracle's Babylon code models](https://github.com/beehive-lab/TornadoVM/pull/1304) (OpenJDK's code reflection), and unmodified HAT programs. 
 -  **[mlxVS](https://github.com/mikepapadim/mlxvs)** — author. GPU k-NN search and k-NN graph construction on Apple silicon, built on MLX
+-  **[Apache TVM](https://github.com/apache/tvm)** — contributor to the core compiler during my employment to OctoAI.
 -  **[Neo4j](https://github.com/neo4j/neo4j)** — contributor to the Cypher Runtime, working on query execution and performance-critical database runtime components.
 
